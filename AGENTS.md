@@ -10,6 +10,7 @@ If maintaining the repository:
 - Use progressive disclosure: keep SKILL.md concise and link directly to focused resources. Maintain relative links and avoid duplicated rules.
 - Preserve both design principles in README.md.
 - Do not add third-party visual assets without recorded rights and explicit approval. Do not store user uploads, private event material, contact details or generated outputs from real requests in the repository by default.
+- Maintain adaptive workflows: standardize outcomes and safeguards, not the number, order or depth of creative steps. Preserve scoped edits and avoid aesthetic templates.
 - Never require a particular rendering method. Keep scripts optional and document dependencies.
 - Verify changes, distinguish tested behavior from intended behavior, and update the roadmap/changelog when appropriate.
 - Do not change visibility, publish a release or claim supported platforms without authorization and evaluation.

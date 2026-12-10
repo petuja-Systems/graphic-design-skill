@@ -4,7 +4,9 @@ This library turns visual communication theory, perception research, accessibili
 
 ## How to use
 
-1. Read [art direction](art-direction.md) to define the communication problem and visual concept.
+Use the routing table selectively, in proportion to [the task](../workflows/adaptive-depth.md). Preserve established design decisions for a scoped correction and revisit only relevant foundations; for substantial new work use the relevant knowledge in more depth. These activities can overlap and need no separate written plan.
+
+1. For new visual concepts, use [art direction](art-direction.md) to define the communication problem and visual concept.
 2. Use [visual hierarchy](visual-hierarchy.md), [composition](composition.md) and [typography](typography.md) to structure the message.
 3. Load [color theory](color-theory.md), [imagery](imagery.md), [accessibility](accessibility.md) and [branding](branding.md) as required. Accessibility and brand integrity always apply, even when a detailed module is not needed.
 4. For inspiration, use [professional practice](professional-practice.md) selectively. It discusses publicly documented design work without bundling images or copying layouts.
@@ -12,10 +14,10 @@ This library turns visual communication theory, perception research, accessibili
 
 | Module | Read when | Key decision |
 | --- | --- | --- |
-| [Art direction](art-direction.md) | Every new or redesigned graphic | What should the visual concept accomplish? |
-| [Visual hierarchy](visual-hierarchy.md) | Every graphic | What should people notice, understand and act on? |
-| [Composition](composition.md) | Every graphic or format adaptation | How should content be grouped and placed? |
-| [Typography](typography.md) | Any graphic with text | Which typographic system supports the message? |
+| [Art direction](art-direction.md) | New or redesigned visual concept | What should the visual concept accomplish? |
+| [Visual hierarchy](visual-hierarchy.md) | New or changed reading order | What should people notice, understand and act on? |
+| [Composition](composition.md) | New or changed layout, including adaptation | How should content be grouped and placed? |
+| [Typography](typography.md) | New or changed typography | Which typographic system supports the message? |
 | [Color theory](color-theory.md) | Selecting or changing palette | How should color create meaning and separation? |
 | [Imagery](imagery.md) | Choosing or producing artwork | What visual asset serves the message? |
 | [Accessibility](accessibility.md) | Any public-facing graphic, especially dense or small text | Can the intended audience access the information? |

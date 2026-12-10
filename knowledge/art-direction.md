@@ -25,9 +25,9 @@ Use the [context layer](../context/README.md) to research the occasion and choos
 
 ## Develop and select concepts
 
-For a new design or full redesign, consider two or more materially distinct concepts internally when useful. They should differ in visual idea, composition or message treatment, not merely background color. Select one based on contextual relevance, clarity, practical implementation, identity fit and character. Do not force a fixed number of alternatives when refining a specific approved design.
+For a new design or full redesign, consider materially distinct concepts internally when creative uncertainty warrants it. A clear, low-uncertainty task may proceed with one strong direction; see [adaptive depth](../workflows/adaptive-depth.md). They should differ in visual idea, composition or message treatment, not merely background color. Select one based on contextual relevance, clarity, practical implementation, identity fit and character. Do not force a fixed number of alternatives when refining a specific approved design.
 
-Use the [selection protocol](../context/selection.md) and [style catalog](../styles/README.md) to reason about alternatives without prescribing a category-specific look. Form a compact design plan before rendering:
+Use the [selection protocol](../context/selection.md) and [style catalog](../styles/README.md) to reason about alternatives without prescribing a category-specific look. Resolve the relevant design choices, either in a compact plan or during targeted visual exploration:
 
 ```yaml
 purpose: invite
@@ -46,7 +46,7 @@ identity: preserve supplied organizer mark
 check: factual brief, mobile legibility, contrast, brand fidelity
 ```
 
-This is a fictional illustration of a decision plan, not actual event content or a design template.
+This is a fictional illustration of a decision plan, not actual event content, a mandatory form or a design template.
 
 ## Design principles in action
 

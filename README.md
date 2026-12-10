@@ -39,7 +39,7 @@ The skill is designed for any capable agent. Access to repository files, image i
 | [AGENTS.md](AGENTS.md) | Repository entry point and maintainer conventions |
 | [knowledge/](knowledge/README.md) | Platform-independent design knowledge |
 | [platforms/](platforms/README.md) | Platform-specific specifications |
-| [workflows/](workflows/README.md) | Design task routing and production |
+| [workflows/](workflows/README.md) | Four adaptive task modes, reasoning depth and capability-aware production |
 | [context/](context/README.md) | Research, evidence, audience-aware concept selection |
 | [categories/](categories/README.md) | 15 non-exclusive event categories and notice override |
 | [audiences/](audiences/README.md) | 16 independent, combinable audience need profiles |
@@ -53,7 +53,7 @@ The skill is designed for any capable agent. Access to repository files, image i
 
 ## Status
 
-Early development (M4 context and art direction). The core workflow, evidence-informed design modules, dated Instagram platform profile and context routing are defined. The context layer separates occasion, audience needs and aesthetic decisions, with a [supplementary evidence register](context/sources.md). Detailed production workflows, quality gates and cross-agent visual performance still require development and evaluation. The [Instagram profile](platforms/instagram/README.md) distinguishes native app, publishing API and approximate preview models. See the [design source register](knowledge/sources.md) for research, professional literature, standards and their limitations. See the [roadmap](docs/roadmap.md). No compatibility or output quality benchmark is claimed yet.
+Early development (M5 adaptive workflows). The core workflow, evidence-informed design modules, dated Instagram platform profile and context routing are defined. The context layer separates occasion, audience needs and aesthetic decisions, with a [supplementary evidence register](context/sources.md). The [adaptive workflows](workflows/README.md) now separate task intent, reasoning depth and production method, favor direct execution for simple work and expand selectively for complex tasks. Detailed QA, anti-pattern guidance and cross-agent visual performance evaluation remain upcoming. The [Instagram profile](platforms/instagram/README.md) distinguishes native app, publishing API and approximate preview models. See the [design source register](knowledge/sources.md) for research, professional literature, standards and their limitations. See the [roadmap](docs/roadmap.md). No compatibility or output quality benchmark is claimed yet.
 
 ## License and contributions
 

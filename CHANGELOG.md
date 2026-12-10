@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — M5
+
+- Add flexible create, redesign, refine and adapt workflows; separate task intent, reasoning depth and production route, with direct action for simple work and deeper exploration when justified.
+- Document native image generation/editing, deterministic composition, hybrid and reuse/recomposition routes with capability detection, targeted recovery and transparent fallbacks.
+- Define proportionate brief/asset handling, before/after preservation, purpose-driven revision and actual-artifact delivery; no mandatory concept board, fixed render count, or cosmetic revision quota.
+- Align the skill entry point and context/art-direction modules with adaptive depth, maintain factual and platform gates, and add 16 fictional routing scenarios plus five workflow evidence entries. No graphics or benchmark claims added.
+
 ## Unreleased — M4
 
 - Add an evidence-aware contextual research and concept-selection protocol; distinguish verified facts, audience hypotheses and design judgments.
