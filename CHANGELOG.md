@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — M4
+
+- Add an evidence-aware contextual research and concept-selection protocol; distinguish verified facts, audience hypotheses and design judgments.
+- Add 15 non-exclusive event category profiles and a cross-category change/cancellation notice override.
+- Add 16 combinable audience need profiles and 20 adaptable visual directions, without category-to-style mappings or demographic aesthetic assumptions.
+- Document 16 additional source entries, eight fictional text-only routing cases and limits on research transfer and claims. No third-party artwork or visual templates added.
+
 ## Unreleased — M3
 
 - Document dated native-app and publishing-API image specifications, 3:4 native and 4:5 API-ready feed defaults, 9:16 stories, square and explicit landscape profiles.

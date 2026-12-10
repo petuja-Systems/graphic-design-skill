@@ -21,11 +21,13 @@ Determine, without requiring the user to fill out a form when the input suffices
 - **Emotional character:** a small number of context-specific words connected to the message, not generic aesthetic labels.
 - **Available assets:** authorized images, brand files, fonts and usable production capabilities.
 
+Use the [context layer](../context/README.md) to research the occasion and choose independent audience profiles and relevant categories before selecting an aesthetic direction.
+
 ## Develop and select concepts
 
 For a new design or full redesign, consider two or more materially distinct concepts internally when useful. They should differ in visual idea, composition or message treatment, not merely background color. Select one based on contextual relevance, clarity, practical implementation, identity fit and character. Do not force a fixed number of alternatives when refining a specific approved design.
 
-Form a compact design plan before rendering:
+Use the [selection protocol](../context/selection.md) and [style catalog](../styles/README.md) to reason about alternatives without prescribing a category-specific look. Form a compact design plan before rendering:
 
 ```yaml
 purpose: invite
