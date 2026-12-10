@@ -1,16 +1,14 @@
-# Anti-patterns
+# Anti-pattern catalog
 
-Identify why a visual decision fails in context, not merely whether a stylistic device appears.
+Identify a concrete mismatch between actual artifact and brief, not the mere presence of a stylistic device. Anti-patterns are **diagnostic prompts**, not aesthetic prohibitions, automatic flags, or an instruction to simplify every design. Review relevant patterns when a weakness appears. Use the actual observation, consequence, corrective option and valid exception in each profile.
 
-| Failure | Corrective direction |
+| Area | Profiles |
 | --- | --- |
-| Competing focal points | Establish a clear dominant message and subordinate supporting elements |
-| Unmotivated effects or decoration | Remove effects that impair hierarchy or consume space without serving the concept |
-| Generic synthetic imagery | Use specific, contextually meaningful imagery or a strong typographic composition |
-| Inconsistent typography | Build a deliberate system of roles and relationships |
-| Dense or low-contrast text | Simplify grouping, adjust scale and contrast, and inspect at mobile size |
-| Repeated layouts across unrelated events | Rethink art direction from each brief |
-| Fake logos or altered factual text | Use authentic assets and precise text composition |
-| Resized rather than adapted graphics | Recompose for the chosen aspect ratio |
+| [Hierarchy and composition](hierarchy-layout.md) | AP01 Competing focal points; AP02 Perceptual clutter; AP03 Unclear grouping; AP04 Accidental alignment and spacing; AP05 Template-driven filler |
+| [Typography and accessibility](typography-access.md) | AP06 Illegible supporting details; AP07 Incoherent type relationships; AP08 Broken or ambiguous glyphs; AP09 Weak contrast on changing background; AP10 Color-only meaning |
+| [Content and identity](facts-identity.md) | AP11 Fabricated or mutated facts; AP12 Material information silently removed; AP13 False branding or sponsor attribution; AP14 Misleading shorthand or wording; AP15 False interaction or nonfunctional booking |
+| [Imagery and art direction](imagery-context.md) | AP16 Generic context-free metaphor; AP17 Synthetic documentary ambiguity; AP18 Cultural or demographic stereotyping; AP19 Effects without communicative purpose; AP20 Inconsistent visual language |
+| [Rendering and placement](execution-format.md) | AP21 Visible rendering defects; AP22 Stretching or careless crop; AP23 Overlay/thumbnail conflict; AP24 Export mismatch; AP25 Variant drift |
+| [Workflow and revision](process-scope.md) | AP26 Unnecessary redesign during refinement; AP27 Reproducible template mistaken for creativity; AP28 Polished plan mistaken for final output; AP29 Cosmetic churn; AP30 Overclaiming source or audience evidence |
 
-None of these principles bans an effect when it serves a deliberate design purpose. Detailed analysis and revision cases are planned for M6.
+Use [quality gates](../quality/gates.md) and [severity](../quality/rubric.md) to classify consequences. Fix factual, critical and material issues first. Apply [revision](../quality/revision.md) without imposing a fixed visual style or unrequested scope change. These 30 profiles are project-authored diagnostic heuristics informed by the [design foundations](../knowledge/README.md) and [QA source register](../quality/sources.md). No visual examples or benchmark results are included. A pattern can occur in any production route, including manual or deterministic design.

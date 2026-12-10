@@ -12,5 +12,6 @@ If maintaining the repository:
 - Do not add third-party visual assets without recorded rights and explicit approval. Do not store user uploads, private event material, contact details or generated outputs from real requests in the repository by default.
 - Maintain adaptive workflows: standardize outcomes and safeguards, not the number, order or depth of creative steps. Preserve scoped edits and avoid aesthetic templates.
 - Never require a particular rendering method. Keep scripts optional and document dependencies.
+- Keep QA evidence-based and context-sensitive: separate critical requirements and material defects from subjective preference; do not ban stylistic devices or require a universal quality score.
 - Verify changes, distinguish tested behavior from intended behavior, and update the roadmap/changelog when appropriate.
 - Do not change visibility, publish a release or claim supported platforms without authorization and evaluation.

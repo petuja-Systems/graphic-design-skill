@@ -1,6 +1,6 @@
 # Instagram quality gates
 
-Use these in addition to the general [quality gates](../../quality/README.md). Evaluate the final exported file, not its prompt or the internal design plan. Status values: PASS, FAIL, UNVERIFIED; use NOT_APPLICABLE only for gates outside the requested placement or delivery route.
+Use these in addition to the [general gates](../../quality/gates.md); share evidence where checks overlap. Evaluate the final exported file, not its prompt or the internal design plan. Status values: PASS, FAIL, UNVERIFIED; use NOT_APPLICABLE only for gates outside the requested placement or delivery route.
 
 | ID | Gate | Check and required evidence | Failure action |
 | --- | --- | --- | --- |
@@ -17,10 +17,10 @@ Use these in addition to the general [quality gates](../../quality/README.md). E
 
 ## Evidence model
 
-Internally record for each applicable gate: target, status, evidence/measurement, observed defect, correction and re-check outcome. Evidence may include measured file dimensions, byte size, preview scale, crop rectangle, visual review notes or current documented route constraints. Keep records concise unless the user requests detail.
+Account for each applicable gate with proportionate internal evidence: target, status, evidence/measurement and any relevant defect, correction and re-check outcome. Follow the [shared evidence/status model](../../quality/evidence.md) and distinguish critical/material subchecks from minor/optional ones. Evidence may include measured file dimensions, byte size, preview scale, crop rectangle, visual review notes or current documented route constraints. Keep records concise unless the user requests detail.
 
 A simulated preview can PASS a **model check** but does not guarantee a live-client crop or UI overlay placement. If an actual view is required and unavailable, mark that separate live check UNVERIFIED. The native app and API are not interchangeable. Do not infer actual file size, decoded dimensions, color profile or legibility from a generation prompt.
 
-Factual integrity, requested format, required branding and essential readability are critical. An unresolved defect or unavailable critical check must be clearly disclosed; do not call the graphic fully publication-ready. For unverified optional aspects, explain the limitation without unnecessarily blocking normal design work. Do not publish solely for verification.
+Factual integrity, requested format, required branding and essential readability are critical. An unresolved critical or material defect or unavailable critical/material check must be clearly disclosed; do not call the graphic fully publication-ready. For unverified optional aspects, explain the limitation without unnecessarily blocking normal design work. Do not publish solely for verification.
 
 See [verification](verification.md) for deterministic profile-level test cases. Cross-agent and real-world visual benchmarks remain for M7.

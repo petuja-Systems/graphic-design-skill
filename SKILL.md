@@ -5,7 +5,7 @@ license: Apache-2.0
 compatibility: Requires access to the skill files. Image inspection, reliable web research and image generation or deterministic rendering are useful when available.
 metadata:
   author: petuja Systems
-  version: "0.5.0"
+  version: "0.6.0"
 ---
 
 # Graphic Design Skill
@@ -44,9 +44,9 @@ If the environment cannot create an image, provide the best supported alternativ
 
 ## 5. Inspect and revise
 
-Follow [quality gates](quality/README.md) and [Instagram quality gates](platforms/instagram/quality-gates.md). Examine the actual rendered result at full and mobile display scale where tools permit. Check all factual text against the brief, exact dimensions, readability, alignment, spacing, brand fidelity and visual intent. Do not assume a generated image matches its prompt.
+Follow the [QA guide](quality/README.md), [general gates](quality/gates.md) and [Instagram quality gates](platforms/instagram/quality-gates.md). Inspect the actual final export at native and mobile scale, compare facts/marks to the brief and check requested format, access, composition and intent. Use [inspection](quality/inspection.md) and relevant [anti-patterns](anti-patterns/README.md) to diagnose concrete issues, not enforce a style. Mark applicable checks PASS, FAIL or UNVERIFIED; NOT_APPLICABLE only when genuinely outside scope. Use [evidence and readiness](quality/evidence.md) to distinguish critical/material issues, minor defects and taste.
 
-Correct failed checks and re-render; perform a further design revision whenever material improvements are found. If the inspected output meets the brief and no material improvement is needed, deliver without a cosmetic revision quota. Check the revised output again. Do not claim inspection, OCR, dimensions or external verification unless actually performed. A critical unresolved defect prevents a publication-ready claim.
+Follow [revision](quality/revision.md): fix critical/material issues, re-render and recheck affected criteria on the actual final version; switch methods when needed. If the inspected output meets the brief and no material improvement is needed, deliver without cosmetic revision. Never claim inspection, measurements, OCR or external verification unless actually performed. A critical or material failed/unverified check prevents a fully publication-ready claim; disclose unresolved limitations. A compact review is enough for simple tasks; no compulsory scoring.
 
 ## 6. Deliver
 

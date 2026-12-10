@@ -1,5 +1,12 @@
 # Changelog
 
+## Unreleased — M6
+
+- Add 12 general artifact gates, shared evidence/status and readiness rules, actual-output inspection, a contextual severity model and optional anchored qualitative rubric without a mandatory aggregate score.
+- Add 30 anti-pattern profiles across six areas with symptoms, diagnostic guidance, possible corrections, valid exceptions and gate mappings; no stylistic prohibitions or visual templates.
+- Add targeted revision and stopping policy, 22 fictional QA decision cases and seven evidence entries. Distinguish model, measured, visual and human evidence; do not infer a PASS from prompts or unavailable tools.
+- Align the skill entry point, review/delivery workflow and Instagram QA with shared evidence rules. Actual-output and independent-agent evaluation remain M7.
+
 ## Unreleased — M5
 
 - Add flexible create, redesign, refine and adapt workflows; separate task intent, reasoning depth and production route, with direct action for simple work and deeper exploration when justified.

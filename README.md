@@ -44,8 +44,8 @@ The skill is designed for any capable agent. Access to repository files, image i
 | [categories/](categories/README.md) | 15 non-exclusive event categories and notice override |
 | [audiences/](audiences/README.md) | 16 independent, combinable audience need profiles |
 | [styles/](styles/README.md) | 20 adaptable visual directions, not templates |
-| [anti-patterns/](anti-patterns/README.md) | Design failures and remedies |
-| [quality/](quality/README.md) | Validation and revision |
+| [anti-patterns/](anti-patterns/README.md) | 30 contextual diagnoses, remedies and valid exceptions |
+| [quality/](quality/README.md) | Artifact gates, evidence, optional rubric, severity and revision |
 | [references/](references/README.md) | Optional curated visual references |
 | [examples/](examples/README.md) | Documented examples |
 | [evals/](evals/README.md) | Evaluation methodology |
@@ -53,7 +53,7 @@ The skill is designed for any capable agent. Access to repository files, image i
 
 ## Status
 
-Early development (M5 adaptive workflows). The core workflow, evidence-informed design modules, dated Instagram platform profile and context routing are defined. The context layer separates occasion, audience needs and aesthetic decisions, with a [supplementary evidence register](context/sources.md). The [adaptive workflows](workflows/README.md) now separate task intent, reasoning depth and production method, favor direct execution for simple work and expand selectively for complex tasks. Detailed QA, anti-pattern guidance and cross-agent visual performance evaluation remain upcoming. The [Instagram profile](platforms/instagram/README.md) distinguishes native app, publishing API and approximate preview models. See the [design source register](knowledge/sources.md) for research, professional literature, standards and their limitations. See the [roadmap](docs/roadmap.md). No compatibility or output quality benchmark is claimed yet.
+Early development (M6 quality assurance and anti-patterns). The core workflow, evidence-informed design modules, dated Instagram platform profile and context routing are defined. The context layer separates occasion, audience needs and aesthetic decisions, with a [supplementary evidence register](context/sources.md). The [adaptive workflows](workflows/README.md) now separate task intent, reasoning depth and production method, favor direct execution for simple work and expand selectively for complex tasks. The [QA framework](quality/README.md) and [diagnostic catalog](anti-patterns/README.md) distinguish critical requirements, material communication issues, minor defects and taste; review the final artifact and revise only with purpose. Cross-agent and real-output evaluation remain upcoming. The [Instagram profile](platforms/instagram/README.md) distinguishes native app, publishing API and approximate preview models. See the [design source register](knowledge/sources.md) for research, professional literature, standards and their limitations. See the [roadmap](docs/roadmap.md). No compatibility or output quality benchmark is claimed yet.
 
 ## License and contributions
 
