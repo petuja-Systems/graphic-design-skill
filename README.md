@@ -51,7 +51,7 @@ The skill is designed for any capable agent. Access to repository files, image i
 
 ## Status
 
-Early development (M1 foundation). The core workflow is defined, but platform specifications, detailed design knowledge and cross-agent visual performance still need systematic development and evaluation. See the [roadmap](docs/roadmap.md). No compatibility or output quality benchmark is claimed yet.
+Early development (M2 core design knowledge). The core workflow and evidence-informed design modules are defined; detailed platform specifications, context profiles, production workflows and cross-agent visual performance still need systematic development and evaluation. See the [design source register](knowledge/sources.md) for research, professional literature, standards and their limitations. See the [roadmap](docs/roadmap.md). No compatibility or output quality benchmark is claimed yet.
 
 ## License and contributions
 

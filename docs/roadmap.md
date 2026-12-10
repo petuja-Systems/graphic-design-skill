@@ -14,4 +14,4 @@ The first release targets static Instagram graphics. Expansion to other media is
 | M8 — Public Release 1.0 | Documentation, usage examples, installable skill and release review | Maintainer approval, quality evidence, validated links and clean public contents |
 | M9+ — Community References | Optional licensed visual reference collection | Rights and annotations documented for every accepted asset |
 
-M1 is the initial foundation. Later milestones extend the introductory resources rather than require a rewrite. No public release or visual performance claims until evaluation.
+M1 established the foundation. M2 adds the evidence-informed design knowledge library and source register. Later milestones extend these resources rather than require a rewrite. No public release or visual performance claims until evaluation.

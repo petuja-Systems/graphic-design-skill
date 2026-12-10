@@ -5,7 +5,7 @@ license: Apache-2.0
 compatibility: Requires access to the skill files. Image inspection, reliable web research and image generation or deterministic rendering are useful when available.
 metadata:
   author: petuja Systems
-  version: "0.1.0"
+  version: "0.2.0"
 ---
 
 # Graphic Design Skill
@@ -27,7 +27,7 @@ Ask only when missing or contradictory critical information, necessary rights, o
 
 ## 3. Develop art direction
 
-Read [design foundations](knowledge/README.md), [context and audience](categories/README.md), [style selection](styles/README.md) and [anti-patterns](anti-patterns/README.md). Use more specific modules as they become available. Inspect the original and retain intentional brand or cultural characteristics as appropriate.
+Read [design foundations](knowledge/README.md) and its routing table. Use [art direction](knowledge/art-direction.md), [visual hierarchy](knowledge/visual-hierarchy.md), [composition](knowledge/composition.md) and [typography](knowledge/typography.md) for a new or redesigned graphic; load other knowledge modules when relevant. Always apply accessibility and brand-integrity safeguards. Use [context and audience](categories/README.md), [style selection](styles/README.md) and [anti-patterns](anti-patterns/README.md) as appropriate. Inspect the original and retain intentional brand or cultural characteristics. Distinguish evidence and design heuristics; do not impose a universal aesthetic.
 
 Choose an intentional visual concept in relation to the audience, occasion and content. Decide hierarchy, typography, palette, composition, imagery and visual focal point before producing the graphic. Aim for distinctiveness and fitness for purpose, not a universal minimalistic look. Internally consider alternative treatments where useful; present one strong design by default.
 
