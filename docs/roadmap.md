@@ -1,0 +1,17 @@
+# Roadmap
+
+The first release targets static Instagram graphics. Expansion to other media is architectural, not a current commitment.
+
+| Milestone | Scope | Acceptance criteria |
+| --- | --- | --- |
+| M1 — Foundation | Project structure, license, skill and URL entry | Canonical instructions, linked modules, documented scope and defaults; structural verification |
+| M2 — Core Design Knowledge | Typography, composition, color, hierarchy, imagery, accessibility, branding | Actionable separate knowledge modules, context-sensitive guidance and source review |
+| M3 — Instagram Support | Feed, story, resolution, crop, safe zones and mobile readability | Dated sourced platform profiles and checkable requirements |
+| M4 — Context & Art Direction | Research, audience, event categories, style catalog | Context-specific routing without a universal visual style |
+| M5 — Workflows | Create, redesign, refine, adapt; production routes | Each mode delivers a graphic with capability-aware fallbacks |
+| M6 — QA & Anti-Patterns | Factual gates, actual visual inspection, revision, common failures | Explicit pass/fail/unverified gates and revision loop |
+| M7 — Evaluation & Compatibility | Realistic cases, baseline comparisons, URL invocation, different capabilities | Recorded tests with outputs and limitations; no unlicensed materials |
+| M8 — Public Release 1.0 | Documentation, usage examples, installable skill and release review | Maintainer approval, quality evidence, validated links and clean public contents |
+| M9+ — Community References | Optional licensed visual reference collection | Rights and annotations documented for every accepted asset |
+
+M1 is the initial foundation. Later milestones extend the introductory resources rather than require a rewrite. No public release or visual performance claims until evaluation.

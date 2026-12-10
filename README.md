@@ -1,0 +1,60 @@
+# Graphic Design Skill
+
+An open-source graphic design skill for AI agents, maintained by petuja Systems. It combines contextual research, professional art direction, design knowledge and iterative quality assurance to create, redesign and adapt static graphics.
+
+## Design philosophy
+
+> **Standardize the design process, not the design itself.**
+>
+> **Design for Instagram, not merely resize for Instagram.**
+
+The first supported platform is Instagram. The underlying design knowledge and workflows are intentionally platform-independent.
+
+## Quick start
+
+Attach an existing graphic (or describe a new one) to an agent that can access this repository, then ask:
+
+> Redesign this graphic using https://github.com/petuja-Systems/graphic-design-skill.
+
+By default, the skill selects an appropriate design direction autonomously and produces a 3:4 Instagram feed graphic. Optionally specify a format, mode, brand constraints or intended audience, for example:
+
+> Use https://github.com/petuja-Systems/graphic-design-skill to redesign this poster for an Instagram feed post and story.
+
+Agents should start with [SKILL.md](SKILL.md), and follow its linked instructions from the same repository revision. Agents that support installable skills can load the repository directory as a skill according to their own installation mechanism. No installation or separate service is required for URL-based use when the agent can retrieve the files.
+
+## Scope
+
+- Static Instagram feed graphics and stories, including event announcements, community notices and informational graphics.
+- Creation, redesign, targeted refinement and format adaptation.
+- Context-sensitive style selection, factual verification, mobile readability and revision.
+- No publishing, social media management, print production, animation or video.
+
+The skill is designed for any capable agent. Access to repository files, image inspection, web research and image production varies by environment. Generative imagery is optional; deterministic graphic rendering is an alternative. An agent without suitable production capabilities must explain the limitation rather than pretend to deliver a finished graphic.
+
+## Project structure
+
+| Area | Purpose |
+| --- | --- |
+| [SKILL.md](SKILL.md) | Canonical execution instructions |
+| [AGENTS.md](AGENTS.md) | Repository entry point and maintainer conventions |
+| [knowledge/](knowledge/README.md) | Platform-independent design knowledge |
+| [platforms/](platforms/README.md) | Platform-specific specifications |
+| [workflows/](workflows/README.md) | Design task routing and production |
+| [categories/](categories/README.md) | Context and audience guidance |
+| [styles/](styles/README.md) | Visual design directions |
+| [anti-patterns/](anti-patterns/README.md) | Design failures and remedies |
+| [quality/](quality/README.md) | Validation and revision |
+| [references/](references/README.md) | Optional curated visual references |
+| [examples/](examples/README.md) | Documented examples |
+| [evals/](evals/README.md) | Evaluation methodology |
+| [scripts/](scripts/README.md) | Optional deterministic tooling |
+
+## Status
+
+Early development (M1 foundation). The core workflow is defined, but platform specifications, detailed design knowledge and cross-agent visual performance still need systematic development and evaluation. See the [roadmap](docs/roadmap.md). No compatibility or output quality benchmark is claimed yet.
+
+## License and contributions
+
+[Apache License 2.0](LICENSE). See [CONTRIBUTING.md](CONTRIBUTING.md). Third-party assets are not included in the initial version and must retain their own documented licenses if accepted in the future.
+
+Independent project by petuja Systems; not affiliated with Instagram.
