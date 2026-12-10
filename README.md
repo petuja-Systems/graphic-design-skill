@@ -1,6 +1,4 @@
-# Graphic Design Skill
-
-**Better graphics from the AI you already use.**
+# ![Graphic Design Skill — Better graphics from the AI you already use.](assets/branding/graphic-design-skill-social-preview.png)
 
 A free, open-source, provider-neutral skill for creating and redesigning static graphics, maintained by **petuja Systems**. Built for Instagram first.
 
