@@ -1,20 +1,102 @@
+# Canonical project targets; not an exhaustive list of accepted Instagram assets.
+# Coordinates in pixels use a top-left origin; safe margins are inward.
+# See sources.md and safe-zones.md for evidence and scope.
+schema_version: 1
 platform: instagram
-status: initial-project-profiles
+reviewed: "2026-12-10"
 default: feed-portrait
+default_route: native-app
+api_feed_default: feed-portrait-alternative
 formats:
   feed-portrait:
+    placement: feed
     aspect_ratio: "3:4"
     width: 1080
     height: 1440
+    native_app: within_documented_range
+    publishing_api: outside_documented_range
   feed-portrait-alternative:
+    placement: feed
     aspect_ratio: "4:5"
     width: 1080
     height: 1350
+    native_app: within_documented_range
+    publishing_api: within_documented_range
   feed-square:
+    placement: feed
     aspect_ratio: "1:1"
     width: 1080
     height: 1080
+    native_app: within_documented_range
+    publishing_api: within_documented_range
+  feed-landscape:
+    placement: feed
+    aspect_ratio: "approximately 1.91:1"
+    width: 1080
+    height: 566
+    explicit_request_only: true
+    native_app: within_documented_range
+    publishing_api: within_documented_range
   story:
+    placement: story
     aspect_ratio: "9:16"
     width: 1080
     height: 1920
+    native_app: recommended
+    publishing_api: recommended
+route_constraints:
+  native_app_feed:
+    source: IG01
+    original_resolution_width_px: [320, 1080]
+    aspect_ratio_width_over_height: [0.75, 1.91]
+    # PNG/JPEG are project delivery choices, not a documented app guarantee.
+  publishing_api_feed:
+    source: IG02
+    aspect_ratio_width_over_height: [0.8, 1.91]
+    width_px_after_platform_scaling: [320, 1440]
+    mime_type: image/jpeg
+    max_file_size_documented: "8 MB"
+    conservative_max_file_bytes: 8000000
+    color_space: sRGB
+  publishing_api_story:
+    source: IG02
+    recommended_aspect_ratio: "9:16"
+    mime_type: image/jpeg
+    max_file_size_documented: "8 MB"
+    conservative_max_file_bytes: 8000000
+    color_space: sRGB
+carousel:
+  same_dimensions_per_slide: true
+  # The native app and connectors may have different limits.
+  publishing_api_max_items_documented: 20
+  publishing_api_source: IG04
+preview:
+  # Project models, not guaranteed device UI geometry.
+  mobile_widths_px: [320, 360, 390]
+  primary_mobile_width_px: 360
+  grid_thumbnail_width_px: 120
+  grid_center_crop_aspect_ratio: "3:4"
+  optional_grid_square_stress_test: true
+  feed_content_margin_fraction: 0.05
+story_margins:
+  # Project conservative organic-story heuristic; not official platform limits.
+  organic:
+    top_fraction: 0.15
+    bottom_fraction: 0.20
+    left_fraction: 0.06
+    right_fraction: 0.06
+    top_px: 288
+    bottom_px: 384
+    left_px: 65
+    right_px: 65
+  # Official paid image-ad guidance for comparison only (ads out of scope).
+  paid_image_ad_reference:
+    source: IG05
+    top_fraction: 0.14
+    bottom_fraction: 0.35
+    left_fraction: 0.06
+    right_fraction: 0.06
+    top_px: 269
+    bottom_px: 672
+    left_px: 65
+    right_px: 65

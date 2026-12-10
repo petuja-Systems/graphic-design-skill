@@ -4,6 +4,6 @@ Platform modules contain medium-specific requirements and their dated sources. D
 
 | Platform | Status |
 | --- | --- |
-| [Instagram](instagram/README.md) | Initial target; detailed specification planned for M3 |
+| [Instagram](instagram/README.md) | Static organic feed and stories; M3 profile documented, live rendering and cross-agent evaluation pending |
 
 Do not silently expand the project's supported platforms. For an unsupported destination explain the current scope.

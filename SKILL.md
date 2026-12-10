@@ -5,7 +5,7 @@ license: Apache-2.0
 compatibility: Requires access to the skill files. Image inspection, reliable web research and image generation or deterministic rendering are useful when available.
 metadata:
   author: petuja Systems
-  version: "0.2.0"
+  version: "0.3.0"
 ---
 
 # Graphic Design Skill
@@ -14,7 +14,7 @@ Standardize the design process, not the design itself. Design for Instagram, not
 
 ## 1. Route the task
 
-Follow [workflow routing](workflows/README.md). If an image is supplied, default to redesign; if only a brief is supplied, default to create. Honor explicit refinement or adaptation requests. Use Instagram 3:4 feed by default unless the user specifies another format or destination. Read [Instagram requirements](platforms/instagram/README.md) for all deliverables.
+Follow [workflow routing](workflows/README.md). If an image is supplied, default to redesign; if only a brief is supplied, default to create. Honor explicit refinement or adaptation requests. Use Instagram 3:4 feed by default for native-app delivery; use 4:5 if API-compatible feed delivery is explicitly requested without a ratio, and 9:16 for stories. Respect explicit formats and flag route conflicts without silently recropping. Read [Instagram requirements](platforms/instagram/README.md) and its selected placement, export and preview rules for all deliverables.
 
 Ask only when missing or contradictory critical information, necessary rights, or explicitly requested user involvement prevents meaningful progress. Do not ask the user to select among routine style options.
 
@@ -43,7 +43,7 @@ If the environment cannot create an image, provide the best supported alternativ
 
 ## 5. Inspect and revise
 
-Follow [quality gates](quality/README.md). Examine the actual rendered result at full and mobile display scale where tools permit. Check all factual text against the brief, exact dimensions, readability, alignment, spacing, brand fidelity and visual intent. Do not assume a generated image matches its prompt.
+Follow [quality gates](quality/README.md) and [Instagram quality gates](platforms/instagram/quality-gates.md). Examine the actual rendered result at full and mobile display scale where tools permit. Check all factual text against the brief, exact dimensions, readability, alignment, spacing, brand fidelity and visual intent. Do not assume a generated image matches its prompt.
 
 Correct failed checks and re-render; perform a further design revision whenever material improvements are found. Check the revised output again. Do not claim inspection, OCR, dimensions or external verification unless actually performed. A critical unresolved defect prevents a publication-ready claim.
 

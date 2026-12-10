@@ -16,7 +16,7 @@ Attach an existing graphic (or describe a new one) to an agent that can access t
 
 > Redesign this graphic using https://github.com/petuja-Systems/graphic-design-skill.
 
-By default, the skill selects an appropriate design direction autonomously and produces a 3:4 Instagram feed graphic. Optionally specify a format, mode, brand constraints or intended audience, for example:
+By default, the skill selects an appropriate design direction autonomously and produces a 3:4 Instagram feed graphic for native-app delivery. For explicitly API-compatible feed delivery, the default is 4:5; stories use 9:16. Optionally specify a format, mode, brand constraints or intended audience, for example:
 
 > Use https://github.com/petuja-Systems/graphic-design-skill to redesign this poster for an Instagram feed post and story.
 
@@ -51,7 +51,7 @@ The skill is designed for any capable agent. Access to repository files, image i
 
 ## Status
 
-Early development (M2 core design knowledge). The core workflow and evidence-informed design modules are defined; detailed platform specifications, context profiles, production workflows and cross-agent visual performance still need systematic development and evaluation. See the [design source register](knowledge/sources.md) for research, professional literature, standards and their limitations. See the [roadmap](docs/roadmap.md). No compatibility or output quality benchmark is claimed yet.
+Early development (M3 Instagram platform support). The core workflow, evidence-informed design modules and dated Instagram platform profile are defined; context profiles, production workflows and cross-agent visual performance still need systematic development and evaluation. The [Instagram profile](platforms/instagram/README.md) distinguishes native app, publishing API and approximate preview models. See the [design source register](knowledge/sources.md) for research, professional literature, standards and their limitations. See the [roadmap](docs/roadmap.md). No compatibility or output quality benchmark is claimed yet.
 
 ## License and contributions
 
