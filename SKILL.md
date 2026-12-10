@@ -5,12 +5,14 @@ license: Apache-2.0
 compatibility: Requires access to the skill files. Image inspection, reliable web research and image generation or deterministic rendering are useful when available.
 metadata:
   author: petuja Systems
-  version: "0.6.0"
+  version: "0.7.0"
 ---
 
 # Graphic Design Skill
 
 Standardize the design process, not the design itself. Design for Instagram, not merely resize for Instagram.
+
+Improve everyday AI-assisted graphics; do not claim professional-design equivalence. Prioritize a meaningful, readable, accurate result over decorative spectacle, while respecting the brief's visual character. Simplicity is an option, not a prescribed style.
 
 ## 1. Route the task
 
@@ -30,13 +32,13 @@ Ask only when missing or contradictory critical information, necessary rights, o
 
 Use the [design foundations](knowledge/README.md) routing table to consult relevant modules. For a full new concept, use [art direction](knowledge/art-direction.md), [visual hierarchy](knowledge/visual-hierarchy.md), [composition](knowledge/composition.md) and [typography](knowledge/typography.md) as relevant; a scoped correction does not require restarting art direction. Always apply accessibility and brand-integrity safeguards. When context or a new direction warrants it, use [context routing](context/README.md): select relevant [event categories](categories/README.md), independent [audience profiles](audiences/README.md) and a suitable [visual direction](styles/README.md) using the [selection protocol](context/selection.md). Categories and audience profiles do not prescribe aesthetics. Use [anti-patterns](anti-patterns/README.md) as appropriate. Inspect the original and retain intentional brand or cultural characteristics. Distinguish evidence and design heuristics; do not impose a universal aesthetic.
 
-For a new direction, choose an intentional visual concept in relation to the audience, occasion and content; for a scoped change, preserve the approved concept. Resolve the relevant hierarchy, typography, palette, composition, imagery and visual focal point; these can be developed while producing and inspecting the graphic. Aim for distinctiveness and fitness for purpose, not a universal minimalistic look. Internally consider alternative treatments where useful; present one strong design by default.
+For a new direction, choose an intentional visual concept in relation to the audience, occasion and content; for a scoped change, preserve the approved concept. Resolve the relevant hierarchy, typography, palette, composition, imagery and visual focal point; these can be developed while producing and inspecting the graphic. Aim for distinctiveness and fitness for purpose, not a universal minimalistic look. On a full redesign, reconsider the source's layout and visual anchor, not just its surface effects; retain the structure only when it serves the new concept or a real constraint. Internally consider alternative treatments where useful; present one strong design by default.
 
 Optional licensed references may inform decisions but are not mandatory. See [reference policy](references/README.md). Use references as inspiration, not layouts to copy.
 
 ## 4. Produce
 
-Use [capability-aware production routing](workflows/production/README.md): native image generation/editing, deterministic composition, hybrid production or reuse/recomposition. Select and switch methods according to observed needs, not a fixed preference. Use original supplied logos as assets; do not generate approximations. Prefer exact text composition for text-heavy content, critical contact data, schedules and precise branding. Never send source files to a separate external service without authorization.
+Use [capability-aware production routing](workflows/production/README.md): native image generation/editing, deterministic composition, hybrid production or reuse/recomposition. Select and switch methods according to observed needs, not a fixed preference. Use original supplied logos as assets; do not generate approximations. Prefer a higher-quality authorized original to a soft raster extraction when available; flag consequential quality limits without inventing a substitute. Prefer exact text composition for text-heavy content, critical contact data, schedules and precise branding. Never send source files to a separate external service without authorization.
 
 Format according to the selected platform and preserve typography, hierarchy and identity when adapting to another aspect ratio; recompose, do not stretch or crop important information.
 

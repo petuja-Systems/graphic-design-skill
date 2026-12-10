@@ -1,6 +1,6 @@
 # Optional visual references
 
-No positive or negative visual reference assets are included at this stage. The skill must work without them.
+No positive or negative visual reference assets are included in the initial beta. The skill must work without them.
 
 For future community contributions, record creator, source, license/permission, category, style, annotations, and any relevant third-party rights. Use only material authorized for repository redistribution. Do not publish real submitted graphics without specific permission.
 

@@ -1,62 +1,95 @@
 # Graphic Design Skill
 
-An open-source graphic design skill for AI agents, maintained by petuja Systems. It combines contextual research, professional art direction, design knowledge and iterative quality assurance to create, redesign and adapt static graphics.
+**Better graphics from the AI you already use.**
 
-## Design philosophy
+A free, open-source, provider-neutral skill for creating and redesigning static graphics, maintained by **petuja Systems**. Built for Instagram first.
 
-> **Standardize the design process, not the design itself.**
+[![Version](https://img.shields.io/badge/beta-0.7.0-2563eb)](CHANGELOG.md)
+[![License](https://img.shields.io/badge/license-Apache%202.0-2563eb)](LICENSE)
+[![Scope](https://img.shields.io/badge/platform-Instagram-687586)](platforms/instagram/README.md)
+
+> Standardize the design process, not the design itself.
 >
-> **Design for Instagram, not merely resize for Instagram.**
+> Design for Instagram, not merely resize for Instagram.
 
-The first supported platform is Instagram. The underlying design knowledge and workflows are intentionally platform-independent.
+## Why this exists
+
+AI-generated posters often look interchangeable: too many effects, competing headlines, generic imagery and sometimes inaccurate text. If someone would already use AI to make a graphic, this skill gives their agent a better process: understand the message, research relevant context, choose an intentional visual direction, produce a graphic and check what was actually created.
+
+It is **not a replacement for professional designers**, an image generator, or a collection of rigid templates. It is an attempt to make everyday AI-assisted design more considered, useful and varied. A simple, clear poster can stand out without being elaborate. An expressive or richly detailed poster can be equally effective when the occasion calls for it.
 
 ## Quick start
 
-Attach an existing graphic (or describe a new one) to an agent that can access this repository, then ask:
+1. Open an agent that can access repository files and create or render images.
+2. Attach an existing poster, or describe the graphic you need.
+3. Ask:
 
-> Redesign this graphic using https://github.com/petuja-Systems/graphic-design-skill.
+```text
+Redesign this poster using https://github.com/petuja-Systems/graphic-design-skill.
+```
 
-By default, the skill selects an appropriate design direction autonomously and produces a 3:4 Instagram feed graphic for native-app delivery. For explicitly API-compatible feed delivery, the default is 4:5; stories use 9:16. Optionally specify a format, mode, brand constraints or intended audience, for example:
+That's it. The agent should read [SKILL.md](SKILL.md), use the relevant linked knowledge and workflows, choose an appropriate direction, and deliver an actual graphic when its capabilities allow. It should ask only when missing or contradictory information really blocks a reliable result.
 
-> Use https://github.com/petuja-Systems/graphic-design-skill to redesign this poster for an Instagram feed post and story.
+No prompt engineering, account with this project, or dedicated app is required. If the agent cannot retrieve repository files, [use a local copy or install the skill](docs/usage.md). URL invocation depends on the agent's available access and instruction-following; it is not guaranteed to activate automatically.
 
-Agents should start with [SKILL.md](SKILL.md), and follow its linked instructions from the same repository revision. Agents that support installable skills can load the repository directory as a skill according to their own installation mechanism. No installation or separate service is required for URL-based use when the agent can retrieve the files.
+## What you can do
 
-## Scope
-
-- Static Instagram feed graphics and stories, including event announcements, community notices and informational graphics.
-- Creation, redesign, targeted refinement and format adaptation.
-- Context-sensitive style selection, factual verification, mobile readability and revision.
-- No publishing, social media management, print production, animation or video.
-
-The skill is designed for any capable agent. Access to repository files, image inspection, web research and image production varies by environment. Generative imagery is optional; deterministic graphic rendering is an alternative. An agent without suitable production capabilities must explain the limitation rather than pretend to deliver a finished graphic.
-
-## Project structure
-
-| Area | Purpose |
+| Task | Example |
 | --- | --- |
-| [SKILL.md](SKILL.md) | Canonical execution instructions |
-| [AGENTS.md](AGENTS.md) | Repository entry point and maintainer conventions |
-| [knowledge/](knowledge/README.md) | Platform-independent design knowledge |
-| [platforms/](platforms/README.md) | Platform-specific specifications |
-| [workflows/](workflows/README.md) | Four adaptive task modes, reasoning depth and capability-aware production |
-| [context/](context/README.md) | Research, evidence, audience-aware concept selection |
-| [categories/](categories/README.md) | 15 non-exclusive event categories and notice override |
-| [audiences/](audiences/README.md) | 16 independent, combinable audience need profiles |
-| [styles/](styles/README.md) | 20 adaptable visual directions, not templates |
-| [anti-patterns/](anti-patterns/README.md) | 30 contextual diagnoses, remedies and valid exceptions |
-| [quality/](quality/README.md) | Artifact gates, evidence, optional rubric, severity and revision |
-| [references/](references/README.md) | Optional curated visual references |
-| [examples/](examples/README.md) | Documented examples |
-| [evals/](evals/README.md) | Evaluation methodology |
-| [scripts/](scripts/README.md) | Optional deterministic tooling |
+| **Create** | Create an Instagram announcement from a brief. |
+| **Redesign** | Give an existing event poster a new visual treatment while preserving its facts. |
+| **Refine** | Correct a time or improve readability without unnecessarily changing the approved design. |
+| **Adapt** | Recompose a feed graphic into a story while retaining its visual identity. |
 
-## Status
+The same skill works with image generation, exact programmatic or editor-based composition, authorized imagery, or a combination. The method is selected for your request, not for a predefined aesthetic.
 
-Early development (M7 initial practical validation). The core workflow, evidence-informed design modules, dated Instagram platform profile and context routing are defined. The context layer separates occasion, audience needs and aesthetic decisions, with a [supplementary evidence register](context/sources.md). The [adaptive workflows](workflows/README.md) now separate task intent, reasoning depth and production method, favor direct execution for simple work and expand selectively for complex tasks. The [QA framework](quality/README.md) and [diagnostic catalog](anti-patterns/README.md) distinguish critical requirements, material communication issues, minor defects and taste; review the final artifact and revise only with purpose. A limited [initial practical validation](evals/initial-smoke-test.md) has been documented. Broader real-output, baseline and cross-agent evaluation remains ongoing; a pre-1.0 beta is planned. The [Instagram profile](platforms/instagram/README.md) distinguishes native app, publishing API and approximate preview models. See the [design source register](knowledge/sources.md) for research, professional literature, standards and their limitations. See the [roadmap](docs/roadmap.md). No compatibility or output quality benchmark is claimed yet.
+### Instagram profiles
 
-## License and contributions
+| Placement | Default export |
+| --- | --- |
+| Native feed portrait | **1080 × 1440 · 3:4** |
+| API-compatible feed portrait | 1080 × 1350 · 4:5 |
+| Square feed (on request) | 1080 × 1080 · 1:1 |
+| Story | 1080 × 1920 · 9:16 |
 
-[Apache License 2.0](LICENSE). See [CONTRIBUTING.md](CONTRIBUTING.md). Third-party assets are not included in the initial version and must retain their own documented licenses if accepted in the future.
+See the [platform profile](platforms/instagram/README.md) for all supported ratios, delivery-route differences, preview models and export requirements. If you ask for a different explicit supported format, it takes precedence over the default.
 
-Independent project by petuja Systems; not affiliated with Instagram.
+## What's inside
+
+| | |
+| --- | --- |
+| [Design knowledge](knowledge/README.md) | Typography, composition, hierarchy, color, imagery, accessibility, branding and art direction |
+| [Context and research](context/README.md) | Verify facts, identify communication goals, distinguish evidence from assumptions |
+| [Event categories](categories/README.md) | 15 non-exclusive categories and a notice override |
+| [Audience profiles](audiences/README.md) | 16 combinable need profiles, not demographic style presets |
+| [Visual directions](styles/README.md) | 20 adaptable approaches, not templates |
+| [Adaptive workflows](workflows/README.md) | Four task modes, proportionate reasoning and four production routes |
+| [Quality assurance](quality/README.md) | 12 general artifact gates, evidence, optional rubric and revision |
+| [Anti-patterns](anti-patterns/README.md) | 30 contextual diagnoses with remedies and valid exceptions |
+| [Evaluation](evals/README.md) | Practical observations, limits and future comparisons |
+
+The core knowledge is platform-independent. Instagram is the initial supported platform; other placements may be added later. Read the [design source register](knowledge/sources.md), [context evidence](context/sources.md), [workflow evidence](workflows/sources.md) and [QA evidence](quality/sources.md) for the basis and scope of the guidance.
+
+## Beta status and limitations
+
+**v0.7.0 — initial beta.** An [initial real-world smoke test](evals/initial-smoke-test.md) produced a format-correct, readable redesign and showed useful handling of contradictory source information. It was one limited observation, not an independent benchmark, a professional-quality guarantee or evidence of support across all agents.
+
+The skill needs an agent capable of reading its files. The available tools determine whether it can browse sources, inspect an upload, generate imagery, render exact text, inspect the final result and deliver files. Check the actual result before publishing. The skill does not publish posts, schedule content, or replace a human's approval of facts, rights and identity.
+
+## Contribute
+
+Feedback is valuable, especially concrete examples of what went wrong, what improved, and what an ordinary prompt did differently. Please anonymize real tasks and avoid uploading confidential or unlicensed artwork or contact information.
+
+- [Usage and installation](docs/usage.md)
+- [Contributing guidelines](CONTRIBUTING.md)
+- [Text-only usage examples](examples/README.md)
+- [Roadmap](docs/roadmap.md)
+- [Changelog](CHANGELOG.md)
+
+The project deliberately includes no third-party visual reference assets. Future contributions of visual examples must document rights and be explicitly accepted.
+
+## License
+
+[Apache License 2.0](LICENSE) · Maintained by **petuja Systems**.
+
+Independent project; not affiliated with Instagram.

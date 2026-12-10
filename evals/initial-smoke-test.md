@@ -8,6 +8,10 @@ A maintainer used the repository URL in a separate chat with an existing real co
 
 The returned PNG was inspected against the supplied source. The review decoded a 1080 × 1440 RGB PNG with an embedded sRGB ICC profile. At a 360 × 480 reduced preview, the material event, schedule, location, program and booking text were readable. Visual comparison supported retention of the material source information, including the clarified contact; supplementary OCR supported the contact text but was not sufficient as the only evidence. The visual treatment was calmer and more clearly grouped, with a simplified original motif and contrast; the broad information order remained similar to the source. The small raster-extracted organizer mark was visibly soft. No independent rights, exact brand fidelity, live client preview, audience testing or baseline comparison was established.
 
+## Maintainer feedback and action
+
+The calmer, precisely composed output was considered a useful improvement for an ordinary AI-assisted poster workflow, even though it does not demonstrate professional design quality. This is a subjective observation, not an independent rating. The broad layout resemblance and soft logo motivate targeted guidance in [redesign](../workflows/redesign.md), [composition](../workflows/production/composition.md) and the skill entry point. The revised guidance has not yet been retested on that artifact.
+
 ## Outcome
 
 Initial practical smoke test: **successful limited-scope demonstration**, not a full publication-readiness certification for the real graphic. The workflow produced an actual format-correct artifact and used a justified clarification rather than guessing. The result is a reasonable starting point for a public pre-1.0 beta after maintainer release review. Further work should test a broader range of visual concepts and production routes, asset fidelity, independent environments, and compare outcomes against ordinary prompts. One example cannot support a claim of superiority or universal compatibility.
